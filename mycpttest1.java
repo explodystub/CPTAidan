@@ -8,5 +8,6 @@ public class mycpttest1{
 		String name;
 		con.println("What is your name?");
 		name = con.readLine();
+		con.println("Your name is "+name);
 	}
 }
